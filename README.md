@@ -502,4 +502,4 @@ sync: legacy unsigned caches are not accepted for disaster recovery. See the
 
 ## License
 
-Apache-2.0 (OSS).
+Apache-2.0
