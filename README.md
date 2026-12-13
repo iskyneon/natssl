@@ -163,7 +163,7 @@ natssl --version
 
 ## Quick Start
 
-<summary>1 → 2 → 3: token, master, client</summary>
+1 → 2 → 3: token, master, client:
 
 ```bash
 # 1. Shared enrollment token (same value on master + every client)
