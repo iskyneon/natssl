@@ -163,7 +163,6 @@ natssl --version
 
 ## Quick Start
 
-<details>
 <summary>1 → 2 → 3: token, master, client</summary>
 
 ```bash
@@ -184,7 +183,7 @@ sudo systemctl enable --now natssl-client
 
 The client pins the master's Root CA, installs it, enrolls (token + CIDR), and
 receives its own mTLS identity automatically.
-</details>
+
 
 ---
 
